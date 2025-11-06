@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>baza.prod — на карантині</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Balsamiq+Sans&display=swap');
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)),
+                  url('DSC00054.JPG') no-repeat center center/cover;
+      color: white;
+      font-family: 'Balsamiq Sans', cursive;
+      text-align: center;
+    }
+
+    img.logo {
+      width: 150px;
+      margin-bottom: 20px;
+      opacity: 0.9;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, #a855f7, #9333ea, #7e22ce);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: pulse 3s infinite;
+    }
+
+    p {
+      font-size: 1.3rem;
+      opacity: 0.85;
+      margin-top: 0.5rem;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.7; transform: scale(1.03); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.png" alt="baza.prod logo" class="logo">
+  <h1>baza.prod на карантині</h1>
+  <p>Проєкт тимчасово на паузі.<br>Ми повернемось незабаром 🕓</p>
+  <footer>© baza.prod 2025</footer>
+</body>
+</html>
